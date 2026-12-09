@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+streamlit
+matplotlib
+soundfile
+folium
+fpdf
+flask
+flask-cors
+joblib
